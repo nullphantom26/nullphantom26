@@ -1,14 +1,11 @@
-<h1 align="center">NULLPHANTOM</h1>
-<p align="center"><strong>Ayush Jakhmola &nbsp; / &nbsp; Cybersecurity Researcher</strong><br>
-Networking &nbsp; · &nbsp; Offensive Security &nbsp; · &nbsp; Ethical Hacking</p>
-<p align="center">
-<a href="https://tryhackme.com/p/Null.Phantom">TryHackMe</a> &nbsp; / &nbsp;
-<a href="https://github.com/nullphantom26?tab=repositories">Repositories</a> &nbsp; / &nbsp;
-<a href="https://www.instagram.com/nullphantom1/">Instagram</a> &nbsp; / &nbsp;
-<a href="mailto:nullphantom26@gmail.com">Email</a>
-</p>
+<img src="assets/brand/banner.png" width="100%" alt="Networking and Ethical Hacking">
 
-I study how network traffic and application behavior fit together. In my home lab, I build routed networks, inspect packets in Wireshark, and test access controls in Flask applications.
+<p align="center">
+  <img src="assets/brand/logo.webp" width="15%" alt="Null Phantom"> &nbsp; <img src="assets/brand/name.svg" width="69%" alt="NULLPHANTOM">
+</p>
+<p align="center"><strong>Ayush Jakhmola &nbsp; / &nbsp; Cybersecurity Researcher</strong></p>
+
+I’m Ayush, a cybersecurity researcher focused on **networking, offensive security, and ethical hacking**. In my home lab, I trace packets across routed networks and test access controls in web applications. I compare packet captures and API responses before and after a fix to check what changed.
 
 ## Networking
 
@@ -19,7 +16,7 @@ I study how network traffic and application behavior fit together. In my home la
 <details>
 <summary>Explore my networking studies</summary>
 
-| Layer | Topics |
+| Area | Topics |
 | --- | --- |
 | Foundations | OSI and TCP/IP models, encapsulation, LAN, MAN and WAN |
 | Local networks | Ethernet, MAC addresses, switching, ARP and ARP spoofing detection |
@@ -33,11 +30,12 @@ I study how network traffic and application behavior fit together. In my home la
 
 ## Offensive security & ethical hacking
 
-<img src="https://www.kali.org/tools/burpsuite/images/burpsuite-logo.svg" height="38" alt="Burp Suite"> &nbsp; <img src="https://www.kali.org/tools/metasploit-framework/images/metasploit-framework-logo.svg" height="38" alt="Metasploit"> &nbsp; <img src="https://skillicons.dev/icons?i=kali,postman" height="38" alt="Kali Linux and Postman">
+`Burp Suite` · `Metasploit` · `Hydra` · `OWASP ZAP` · `Gobuster`  
+`ffuf` · `SQLmap` · `John the Ripper` · `Hashcat` · `Nikto`
 
-**Burp Suite · Metasploit · Kali Linux · Postman**
+## Scripting & systems
 
-My practice focuses on authorized labs, web requests, authentication, and API permissions.
+<img src="https://skillicons.dev/icons?i=bash,py,linux,flask,sqlite,docker,git" height="42" alt="Bash, Python, Linux, Flask, SQLite, Docker and Git">
 
 <details>
 <summary>Projects and lab environment</summary>
@@ -48,16 +46,24 @@ My practice focuses on authorized labs, web requests, authentication, and API pe
 
 </details>
 
-### Scripting & systems
+## Study platforms
 
-<img src="https://skillicons.dev/icons?i=bash,py,linux,flask,sqlite,docker,git" height="42" alt="Bash, Python, Linux, Flask, SQLite, Docker and Git">
-
-## TryHackMe
-
-[![Null.Phantom — completed rooms and daily streak](assets/tryhackme.svg)](https://tryhackme.com/p/Null.Phantom)
+<p align="center">
+<a href="https://tryhackme.com/p/Null.Phantom"><img src="https://img.shields.io/badge/TryHackMe-Null.Phantom-141c26?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white&amp;labelColor=972537" alt="TryHackMe · Null.Phantom"></a> &nbsp;
+<a href="https://profile.hackthebox.com/profile/01a23d04-800d-7027-9869-603f29eac6fc"><img src="https://img.shields.io/badge/Hack%20The%20Box-nullphantom26-141c26?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9fef00&amp;labelColor=213342" alt="Hack The Box · nullphantom26"></a>
+</p>
 
 ## GitHub activity
+
+<p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="https://img.shields.io/badge/Explore%20repositories-141c26?style=for-the-badge&amp;logo=github&amp;logoColor=42dfff" alt="Explore repositories"></a></p>
 
 <p align="center"><a href="https://github.com/nullphantom26"><img width="590" alt="GitHub contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=nullphantom26&theme=github-dark-blue&hide_border=true&background=0D1117&ring=EF5365&fire=EF5365&currStreakLabel=EF5365"></a></p>
 
 [![GitHub contribution history](https://github-readme-activity-graph.vercel.app/graph?username=nullphantom26&bg_color=0d1117&color=c9d1d9&line=ef5365&point=ffffff&hide_border=true&hide_title=true)](https://github.com/nullphantom26)
+
+## Connect
+
+<p align="center">
+<a href="https://www.instagram.com/nullphantom1/"><img src="https://img.shields.io/badge/Instagram-141c26?style=for-the-badge&amp;logo=instagram&amp;logoColor=ff639c" alt="Instagram"></a> &nbsp;
+<a href="mailto:nullphantom26@gmail.com"><img src="https://img.shields.io/badge/Email-141c26?style=for-the-badge&amp;logo=gmail&amp;logoColor=ff525d" alt="Email"></a>
+</p>
