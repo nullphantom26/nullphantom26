@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 998 210" width="998" height="210">
-<defs><path id="n" d="M0 67V0H12L68 44V0H84V67H72L16 23V67Z"/><path id="l" d="M0 0H15V52H66L55 67H0Z"/></defs>
-<g fill="#f5142d" transform="translate(15 70)" fill-rule="evenodd">
+<defs><path id="n" d="M0 67V0H12L68 44V0H84V67H72L16 23V67Z"/><path id="l" d="M0 0H15V52H66L55 67H0Z"/><linearGradient id="a" x2="0" y2="1"><stop stop-color="#62ffff"/><stop offset=".54" stop-color="#08edee"/><stop offset="1" stop-color="#02c5da"/></linearGradient>
+<linearGradient id="light" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="90"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".54" stop-color="#fff" stop-opacity=".92"/><stop offset="1" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1350 0;1350 0" keyTimes="0;.32;1" begin="1.1s" dur="6s" repeatCount="indefinite"/></linearGradient>
+<clipPath id="reveal"><rect width="998" height="210"><animate attributeName="width" values="0;998" dur="1.1s" calcMode="spline" keySplines=".3 0 .2 1" fill="freeze"/></rect></clipPath></defs>
+<defs><g id="word" transform="translate(15 70)" fill-rule="evenodd">
 <use xlink:href="#n"/><path d="M100 0H115V49L118 52H157L160 49V0H175V56L164 67H111L100 56Z"/>
 <use xlink:href="#l" x="191"/><use xlink:href="#l" x="265"/>
 <path d="M371 67V0H436L447 11V33L436 44H386V67ZM386 14V30H428L432 26V18L428 14Z M461 0H476V26H519V0H534V67H519V39H476V67H461Z M540 67L584 -4L629 67H612L603 53H565L556 67ZM572 41H597L584 20Z"/>
 <use xlink:href="#n" transform="translate(635) scale(.89 1)"/>
 <path d="M719 0H790L781 14H760V67H745V14H719Z M806 0H855L866 11V56L855 67H806L795 56V11ZM813 14L810 17V49L813 52H848L851 49V17L848 14Z M878 67V0H890L921 36L952 0H964V67H949V25L921 57L893 25V67Z"/>
-</g></svg>
+</g></defs><g clip-path="url(#reveal)"><use xlink:href="#word" fill="url(#a)"/><use xlink:href="#word" fill="url(#light)"/></g></svg>

@@ -1,4 +1,4 @@
-<img src="assets/brand/banner.png" width="100%" alt="Networking and Ethical Hacking">
+<p align="center"><img src="assets/brand/banner.png" width="82%" alt="Networking, Ethical Hacking and Offensive Security"></p>
 
 <p align="center">
   <img src="assets/brand/logo.webp" width="15%" alt="Null Phantom"> &nbsp; <img src="assets/brand/name.svg" width="69%" alt="NULLPHANTOM">
