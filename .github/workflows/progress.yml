@@ -1,0 +1,26 @@
+name: TryHackMe progress
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/progress.yml
+      - .github/progress.py
+  schedule:
+    - cron: '47 17 * * *'
+permissions:
+  contents: write
+concurrency: thm-progress
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/progress.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/tryhackme.svg assets/history.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh TryHackMe progress"
+          git push
