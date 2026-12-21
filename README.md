@@ -5,46 +5,38 @@
 </p>
 <p align="center"><strong>Ayush Jakhmola &nbsp; / &nbsp; Cybersecurity Researcher</strong></p>
 
-I’m Ayush, a cybersecurity researcher focused on **networking, offensive security, and ethical hacking**. In my home lab, I trace packets across routed networks and test access controls in web applications. I compare packet captures and API responses before and after a fix to check what changed.
+My work in **networking, offensive security, and ethical hacking** focuses on how traffic moves across network boundaries and how applications enforce access controls. I analyze TCP/IP traffic, assess network segmentation, and test web APIs for authorization flaws. I use packet captures and HTTP responses to document findings and verify fixes.
 
 ## Networking
 
-<img src="https://www.kali.org/tools/wireshark/images/wireshark-logo.svg" height="38" alt="Wireshark"> &nbsp; <img src="https://www.kali.org/tools/nmap/images/nmap-logo.svg" height="38" alt="Nmap"> &nbsp; <img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="36" alt="Cisco">
-
-**Wireshark · Nmap · Cisco Packet Tracer · tcpdump**
-
-<details>
-<summary>Explore my networking studies</summary>
-
-| Area | Topics |
-| --- | --- |
-| Foundations | OSI and TCP/IP models, encapsulation, LAN, MAN and WAN |
-| Local networks | Ethernet, MAC addresses, switching, ARP and ARP spoofing detection |
-| Addressing | IPv4 and IPv6, CIDR, subnetting, segmentation, DHCP and NAT |
-| Routing | Static routes, default gateways, ICMP, ping and traceroute |
-| Transport | TCP and UDP, ports, sockets, three-way handshake, retransmissions, FIN and RST |
-
-**Lab question** · When a packet crosses a router, which addresses change? I use Packet Tracer to follow the frame on each link and compare the Ethernet and IP headers.
-
-</details>
+<p>
+<img src="assets/tools/wireshark.svg" width="44" height="44" alt="Wireshark" title="Wireshark"> &nbsp;
+<img src="assets/tools/nmap.svg" width="44" height="44" alt="Nmap" title="Nmap"> &nbsp;
+<img src="assets/tools/cisco.svg" width="44" height="44" alt="Cisco Packet Tracer" title="Cisco Packet Tracer"> &nbsp;
+<img src="assets/tools/tcpdump.svg" width="44" height="44" alt="tcpdump" title="tcpdump"> &nbsp;
+<img src="assets/tools/ettercap.svg" width="44" height="44" alt="Ettercap" title="Ettercap"> &nbsp;
+<img src="assets/tools/hping3.svg" width="44" height="44" alt="hping3" title="hping3"> &nbsp;
+<img src="assets/tools/netdiscover.svg" width="44" height="44" alt="Netdiscover" title="Netdiscover">
+</p>
 
 ## Offensive security & ethical hacking
 
-`Burp Suite` · `Metasploit` · `Hydra` · `OWASP ZAP` · `Gobuster`  
-`ffuf` · `SQLmap` · `John the Ripper` · `Hashcat` · `Nikto`
+<p>
+<img src="assets/tools/burpsuite.svg" width="44" height="44" alt="Burp Suite" title="Burp Suite"> &nbsp;
+<img src="assets/tools/metasploit-framework.svg" width="44" height="44" alt="Metasploit" title="Metasploit"> &nbsp;
+<img src="assets/tools/hydra.svg" width="44" height="44" alt="Hydra" title="Hydra"> &nbsp;
+<img src="assets/tools/zaproxy.svg" width="44" height="44" alt="OWASP ZAP" title="OWASP ZAP"> &nbsp;
+<img src="assets/tools/gobuster.svg" width="44" height="44" alt="Gobuster" title="Gobuster"> &nbsp;
+<img src="assets/tools/ffuf.svg" width="44" height="44" alt="ffuf" title="ffuf"> &nbsp;
+<img src="assets/tools/sqlmap.svg" width="44" height="44" alt="sqlmap" title="sqlmap"> &nbsp;
+<img src="assets/tools/john.svg" width="44" height="44" alt="John the Ripper" title="John the Ripper"> &nbsp;
+<img src="assets/tools/hashcat.svg" width="44" height="44" alt="Hashcat" title="Hashcat"> &nbsp;
+<img src="assets/tools/nikto.svg" width="44" height="44" alt="Nikto" title="Nikto">
+</p>
 
 ## Scripting & systems
 
 <img src="https://skillicons.dev/icons?i=bash,py,linux,flask,sqlite,docker,git" height="42" alt="Bash, Python, Linux, Flask, SQLite, Docker and Git">
-
-<details>
-<summary>Projects and lab environment</summary>
-
-- **Secure Cloud Online Banking System** — A Flask and SQLite demo for studying how account ownership affects access to records.
-- **Download Organizer** — A Python script that sorts downloads into existing folders by file type.
-- **Home lab** — Zorin OS and Debian, with VirtualBox for isolated environments and Docker for local services.
-
-</details>
 
 ## Study platforms
 
