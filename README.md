@@ -51,7 +51,7 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 
 <p align="center"><a href="https://github.com/nullphantom26"><img width="590" alt="GitHub contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=nullphantom26&theme=github-dark-blue&hide_border=true&background=0D1117&ring=EF5365&fire=EF5365&currStreakLabel=EF5365"></a></p>
 
-[![GitHub contribution history](https://github-readme-activity-graph.vercel.app/graph?username=nullphantom26&bg_color=0d1117&color=c9d1d9&line=ef5365&point=ffffff&hide_border=true&hide_title=true)](https://github.com/nullphantom26)
+[![GitHub contribution history](assets/activity.svg)](https://github.com/nullphantom26)
 
 ## Connect
 
