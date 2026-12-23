@@ -102,6 +102,17 @@ def main():
         pathlib.Path(f'assets/{key}.svg').write_text(svg)
     if '--install' in sys.argv:
         path.write_text(new)
+
+    # Version only the two generated images when their content changes.
+    import hashlib
+    page=path.read_text()
+    for key,svg in images.items():
+        tag=hashlib.sha256(svg.encode()).hexdigest()[:12]
+        page,n=re.subn(r'assets/'+key+r'\.svg(?:\?v=[0-9a-f]+)?',f'assets/{key}.svg?v={tag}',page)
+        if n!=1:
+            raise ValueError('Unexpected image reference: '+key)
+    if page!=path.read_text():
+        path.write_text(page)
     print('Contributions, current days, longest days:',stats(data,today))
 if __name__=='__main__':
     main()
