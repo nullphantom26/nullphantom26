@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="204" viewBox="0 0 860 204">
-<title>23 contributions · 4 current · 4 longest</title>
+<title>13 contributions · 1 current · 3 longest</title>
 <rect width="860" height="204" fill="#0d1117" rx="14"/>
 <path d="M284 39V144 M576 39V144 M32 164H828" stroke="#243846"/>
 <g text-anchor="middle" font-family="Arial,sans-serif">
 <circle cx="430" cy="68" r="46" fill="#0b202b" stroke="#14404b" stroke-width="3"/>
 <circle cx="430" cy="68" r="46" fill="none" stroke="#29e6ef" stroke-width="3" stroke-dasharray="266 24" stroke-linecap="round" transform="rotate(-76 430 68)"/>
 <circle cx="430" cy="22" r="4" fill="#79fcff"/>
-<text x="142" y="85" font-size="36" fill="#eafaff" font-weight="700">23</text>
+<text x="142" y="85" font-size="36" fill="#eafaff" font-weight="700">13</text>
 <text x="142" y="138" font-size="17" fill="#b1c4d1" font-weight="400">Total contributions</text>
-<text x="430" y="80" font-size="34" fill="#69faff" font-weight="700">4</text>
-<text x="430" y="138" font-size="17" fill="#43e6ee" font-weight="400">Current streak · days</text>
-<text x="718" y="85" font-size="36" fill="#eafaff" font-weight="700">4</text>
+<text x="430" y="80" font-size="34" fill="#69faff" font-weight="700">1</text>
+<text x="430" y="138" font-size="17" fill="#43e6ee" font-weight="400">Current streak · day</text>
+<text x="718" y="85" font-size="36" fill="#eafaff" font-weight="700">3</text>
 <text x="718" y="138" font-size="17" fill="#b1c4d1" font-weight="400">Longest streak · days</text>
 <text x="430" y="189" font-size="14" fill="#b1c4d1" font-weight="400">GitHub calendar   ·   01 Dec 2026 – 25 Dec 2026</text>
 </g></svg>

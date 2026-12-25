@@ -49,9 +49,9 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 
 <p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="https://img.shields.io/badge/Explore%20repositories-141c26?style=for-the-badge&amp;logo=github&amp;logoColor=42dfff" alt="Explore repositories"></a></p>
 
-<p align="center"><a href="https://github.com/nullphantom26"><img width="100%" alt="GitHub contributions, current streak and longest streak" src="assets/streak.svg?v=7238dd964a8c"></a></p>
+<p align="center"><a href="https://github.com/nullphantom26"><img width="100%" alt="GitHub contributions, current streak and longest streak" src="assets/streak.svg?v=d27072bc5a52"></a></p>
 
-[![GitHub contribution history](assets/activity.svg?v=474408ac29f0)](https://github.com/nullphantom26)
+[![GitHub contribution history](assets/activity.svg?v=9e2cbdc81ea1)](https://github.com/nullphantom26)
 
 ## Connect
 
