@@ -45,13 +45,21 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 <a href="https://profile.hackthebox.com/profile/01a23d04-800d-7027-9869-603f29eac6fc"><img src="https://img.shields.io/badge/Hack%20The%20Box-nullphantom26-141c26?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9fef00&amp;labelColor=213342" alt="Hack The Box · nullphantom26"></a>
 </p>
 
-## GitHub activity
 
-<p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="https://img.shields.io/badge/Explore%20repositories-141c26?style=for-the-badge&amp;logo=github&amp;logoColor=42dfff" alt="Explore repositories"></a></p>
+<!-- nullphantom:start -->
 
-<p align="center"><a href="https://github.com/nullphantom26"><img width="100%" alt="GitHub contributions, current streak and longest streak" src="assets/streak.svg?v=12567b6f2050"></a></p>
+<img src="assets/phantom/terminal.svg?v=4cbd9ea74a9d" width="100%" alt="NullPhantom • Linux, networking and web security">
 
-[![GitHub contribution history](assets/activity.svg?v=403b8d0a7ea6)](https://github.com/nullphantom26)
+<details open>
+<summary><strong>💻 Languages and Tools</strong></summary>
+
+<img src="assets/phantom/tools.svg?v=281a2ac28216" width="100%" alt="Python, Bash, JavaScript, HTML, CSS, Wireshark, tcpdump, Packet Tracer, ping, dig, Linux, Git, Docker, VirtualBox, SSH">
+
+</details>
+
+<p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><b>Explore all repositories →</b></a></p>
+
+<!-- nullphantom:end -->
 
 ## Connect
 
