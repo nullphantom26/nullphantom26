@@ -59,7 +59,80 @@ def terminal():
    s+=f'<g><animate attributeName="opacity" values="0;1;1" keyTimes="0;{k/100};1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>'+t(219+10.3*j,y,ch,17,white,mono=True)+'</g>'
   s+=f'<g><animate attributeName="opacity" values="0;1;1" keyTimes="0;{(i*22+20)/100};1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>'+t(25,y+25,out,16,'#c1cede',mono=True)+'</g>'
  return svg(244,s)
+from html.parser import HTMLParser
+import re
+class Calendar(HTMLParser):
+ def __init__(self):
+  super().__init__()
+  self.cells={}
+  self.labels={}
+  self.key=None
+ def handle_starttag(self,tag,attrs):
+  d=dict(attrs)
+  if d.get('data-date'):
+   key=d.get('id',d['data-date'])
+   self.cells[key]=d['data-date']
+   self.labels[key]=d.get('data-count') or d.get('aria-label') or d.get('title') or ''
+  if tag=='tool-tip':
+   self.key=d.get('for')
+   if self.key:self.labels[self.key]=''
+ def handle_data(self,value):
+  if self.key:self.labels[self.key]+=value
+ def handle_endtag(self,tag):
+  if tag=='tool-tip':self.key=None
+ def result(self):
+  out={}
+  for k,date in self.cells.items():
+   value=self.labels.get(k,'').strip()
+   match=re.match(r'^(No|[0-9,]+)(?:\s+contribution|$)',value,re.I)
+   if match:out[date]=0 if match[1].lower()=='no' else int(match[1].replace(',',''))
+  return out
+def readurl(path,html=False):
+ headers={'User-Agent':'NullPhantom-Profile','Accept-Language':'en-US'}
+ if not html and os.environ.get('GH_TOKEN'):headers['Authorization']='Bearer '+os.environ['GH_TOKEN']
+ url=('https://github.com/' if html else 'https://api.github.com/')+path
+ with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=25) as f:
+  return f.read().decode() if html else json.load(f)
+def public_days():
+ cal=Calendar()
+ cal.feed(readurl('users/'+user+'/contributions',True))
+ values=cal.result()
+ if not values:raise ValueError('No dated contribution cells')
+ last=dt.date.fromisoformat(max(values))
+ if abs((last-dt.datetime.now(dt.timezone.utc).date()).days)>1:raise ValueError('Stale calendar')
+ dates=[str(last-dt.timedelta(days=i)) for i in reversed(range(30))]
+ return [(d,values[d]) for d in dates]
+def rest_repos():
+ items=[]
+ for page in range(1,101):
+  batch=readurl(f'users/{user}/repos?type=owner&sort=pushed&per_page=100&page={page}')
+  items.extend(batch)
+  if len(batch)<100:break
+ repos=[]
+ for r in items:
+  if r['fork'] or r['private']:continue
+  name=r['name']
+  if not re.fullmatch(r'[A-Za-z0-9_.-]+',name):raise ValueError('Unexpected repository name')
+  sizes=readurl(f'repos/{user}/{name}/languages')
+  edges=[dict(size=n,node=dict(name=l)) for l,n in sizes.items()]
+  repos.append(dict(name=name,stargazerCount=r['stargazers_count'],forkCount=r['forks_count'],isArchived=r['archived'],languages=dict(totalSize=sum(sizes.values()),edges=edges)))
+ if not repos:raise ValueError('No public repositories returned')
+ return repos
 def fetch():
+ if os.environ.get('GH_TOKEN'):
+  try:
+   repos,days=graphql()
+   if len(days)==30 and repos:return repos,days
+  except Exception as e:print('GraphQL failed, using public data:',e)
+ repos=rest_repos()
+ try:days=public_days()
+ except Exception as e:
+  if os.environ.get('GITHUB_ACTIONS') or Path('assets/phantom/terrain.svg').exists():raise
+  print('Calendar unavailable. GitHub Actions will retry:',e)
+  days=None
+ return repos,days
+
+def graphql():
  now=dt.datetime.now(dt.timezone.utc)
  start=(now-dt.timedelta(days=29)).strftime('%Y-%m-%dT00:00:00Z')
  query="""query($cursor:String,$start:DateTime!,$end:DateTime!){
@@ -83,7 +156,7 @@ def fetch():
  days={d['date']:d['contributionCount'] for w in u['contributionsCollection']['contributionCalendar']['weeks'] for d in w['contributionDays']}
  return repos,[(d,days[d]) for d in sorted(days) if start[:10]<=d<=v['end'][:10]]
 def dashboard(repos,days,demo=False):
- if len(days)!=30:raise ValueError('Incomplete calendar')
+ if days is not None and len(days)!=30:raise ValueError('Incomplete calendar')
  counts=collections.Counter()
  total=0
  for repo in repos:
@@ -102,6 +175,7 @@ def dashboard(repos,days,demo=False):
   y=74+37*i
   s+=dot(390,y-5,colors[i])+t(405,y,label or key,15)+box(526,y-12,275,11,'#263548',5)+t(878,y,f'{pct:.1f}%' if total else '—',15,muted,0,'end')
   if pct:s+='<g class="bar">'+box(526,y-12,2.75*pct,11,colors[i],5)+'</g>'
+ if days is None:return svg(253,s)
  s+=box(0,265,900,289)+t(24,303,'Contributions',20,white,1)+t(876,303,str(sum(v for _,v in days))+'  /  30 days',17,cyan,1,'end')
  peak=max(4,math.ceil(max(v for _,v in days)/4)*4)
  for j in range(5):
@@ -149,23 +223,24 @@ def tools():
  return svg(447,s)
 begin='<!-- nullphantom:start -->'
 end='<!-- nullphantom:end -->'
-def build(data=None):
+def build(data):
  files={}
  def img(name,content,alt,width='100%'):
   path='assets/phantom/'+name+'.svg'
   files[path]=content
   return f'<img src="{path}?v={hashlib.sha256(content.encode()).hexdigest()[:12]}" width="{width}" alt="{escape(alt)}">'
- parts=[begin,img('terminal',terminal(),'NullPhantom • Linux, networking and web security'),'<details open>\n<summary><strong>💻 Languages and Tools</strong></summary>',img('tools',tools(),'Python, Bash, JavaScript, HTML, CSS, Wireshark, tcpdump, Packet Tracer, ping, dig, Linux, Git, Docker, VirtualBox, SSH'),'</details>']
+ parts=[begin,img('terminal',terminal(),'NullPhantom • Linux, networking and web security'),'<details open>\n<summary><h2>Languages and Tools</h2></summary><br>',img('tools',tools(),'Python, Bash, JavaScript, HTML, CSS, Wireshark, tcpdump, Packet Tracer, ping, dig, Linux, Git, Docker, VirtualBox, SSH'),'</details>']
  if data:
   repos,days=data
-  parts.extend(['<details open>\n<summary><strong>📊 Stats and Activity</strong></summary>',img('dashboard',dashboard(repos,days),'Public projects, languages and 30-day contributions')])
-  parts.append(img('terrain',terrain(days),'3D contributions, last 30 days'))
-  parts.append('</details>')
+  parts.extend(['## Stats and Activity',img('dashboard',dashboard(repos,days),'Public projects, languages and 30-day contributions')])
+  if not days:parts.append('Contribution graph and 3D map pending the first calendar sync.')
+  else:parts.append(img('terrain',terrain(days),'3D contributions, last 30 days'))
+
   cards=[]
   for i,r in enumerate([r for r in repos if r['name'].lower()!=user and not r['isArchived']][:4]):
    n=r['name']
    cards.append(f'<a href="https://github.com/{user}/{n}">'+img('repo'+str(i),card(r),n,'49%')+'</a>')
-  if cards:parts[2:2]=['<details open>\n<summary><strong>📂 Recently updated repositories</strong></summary>','<p align="center">\n'+'\n'.join(cards)+'\n</p>','</details>']
+  if cards:parts[2:2]=['## Recently updated repositories','<p align="center">\n'+'\n'.join(cards)+'\n</p>']
  parts+=[f'<p align="center"><a href="https://github.com/{user}?tab=repositories"><b>Explore all repositories →</b></a></p>',end]
  return '\n\n'.join(parts),files
 def save(page,files):
