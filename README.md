@@ -66,9 +66,9 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 
 ## Stats and Activity
 
-<img src="assets/phantom/dashboard.svg?v=a1eb542061f6" width="100%" alt="Public projects, languages and 30-day contributions">
+<img src="assets/phantom/dashboard.svg?v=94ad2dffefa0" width="100%" alt="Public projects, languages and 30-day contributions">
 
-<img src="assets/phantom/terrain.svg?v=38b66504188e" width="100%" alt="3D contributions, last 30 days">
+<img src="assets/phantom/terrain.svg?v=1ba9a4ae0a21" width="100%" alt="3D contributions, last 30 days">
 
 <p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="assets/phantom/footer/explore.svg" alt="Explore all repositories" width="245"></a></p>
 
