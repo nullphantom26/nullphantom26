@@ -51,9 +51,28 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 <img src="assets/phantom/terminal.svg?v=4cbd9ea74a9d" width="100%" alt="NullPhantom • Linux, networking and web security">
 
 <details open>
+<summary><strong>📂 Recently updated repositories</strong></summary>
+
+<p align="center">
+<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img src="assets/phantom/repo0.svg?v=f88c7c18c808" width="49%" alt="packet-tracer-topologies"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-networking"><img src="assets/phantom/repo1.svg?v=5dfd4d825f88" width="49%" alt="packet-tracer-networking"></a>
+</p>
+
+</details>
+
+<details open>
 <summary><strong>💻 Languages and Tools</strong></summary>
 
 <img src="assets/phantom/tools.svg?v=281a2ac28216" width="100%" alt="Python, Bash, JavaScript, HTML, CSS, Wireshark, tcpdump, Packet Tracer, ping, dig, Linux, Git, Docker, VirtualBox, SSH">
+
+</details>
+
+<details open>
+<summary><strong>📊 Stats and Activity</strong></summary>
+
+<img src="assets/phantom/dashboard.svg?v=6b12a34287cc" width="100%" alt="Public projects, languages and 30-day contributions">
+
+<img src="assets/phantom/terrain.svg?v=8d01a478653b" width="100%" alt="3D contributions, last 30 days">
 
 </details>
 

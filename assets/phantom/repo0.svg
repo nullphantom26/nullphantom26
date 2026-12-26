@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="104" viewBox="0 0 440 104" font-family="DejaVu Sans, sans-serif" fill="#e7eff8"><style>
+@keyframes hop{0%,40%,100%{transform:translateY(0)}15%{transform:translateY(-6px)}25%{transform:translateY(1px)}}
+@keyframes fillbar{0%{transform:scaleX(0)}25%,95%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes draw{0%{stroke-dashoffset:1}50%,95%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes slide{from{transform:translateX(-100px)}to{transform:translateX(460px)}}
+@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:no-preference){
+.lift{animation:hop 4s ease-in-out infinite}
+.bar{transform-box:fill-box;transform-origin:left center;animation:fillbar 9s ease-in-out infinite}
+.trace{stroke-dasharray:1;animation:draw 9s ease-in-out infinite}
+.glow{animation:pulse 2.5s ease-in-out infinite}
+.beam{animation:slide 4s linear infinite}
+.tile{animation:rise 4s ease-in-out infinite}
+}
+</style><rect x="0" y="0" width="440" height="104" rx="10" fill="#101822"/><g class="beam"><rect x="0" y="0" width="88" height="2" rx="1" fill="#45e4df"/></g><text x="19" y="37" font-size="21" fill="#45e4df" font-weight="400" text-anchor="start">▣</text><text x="49" y="37" font-size="17" fill="#80adff" font-weight="700" text-anchor="start">packet-tracer-topologies</text><circle cx="25" cy="75" r="5" fill="#45e4df"/><text x="40" y="80" font-size="14" fill="#9aadbf" font-weight="400" text-anchor="start">Repository</text><text x="420" y="80" font-size="14" fill="#9aadbf" font-weight="400" text-anchor="end">☆  0      Forks  0</text></svg>
