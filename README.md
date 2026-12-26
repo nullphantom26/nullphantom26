@@ -70,7 +70,7 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 
 <img src="assets/phantom/terrain.svg?v=38b66504188e" width="100%" alt="3D contributions, last 30 days">
 
-<p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><b>Explore all repositories →</b></a></p>
+<p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="assets/phantom/footer/explore.svg" alt="Explore all repositories" width="245"></a></p>
 
 <!-- nullphantom:end -->
 
@@ -80,3 +80,20 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 <a href="https://www.instagram.com/nullphantom1/"><img src="https://img.shields.io/badge/Instagram-141c26?style=for-the-badge&amp;logo=instagram&amp;logoColor=ff639c" alt="Instagram"></a> &nbsp;
 <a href="mailto:nullphantom26@gmail.com"><img src="https://img.shields.io/badge/Email-141c26?style=for-the-badge&amp;logo=gmail&amp;logoColor=ff525d" alt="Email"></a>
 </p>
+
+
+<!-- phantom-connect -->
+<p align="center">
+<a href="https://tryhackme.com/p/Null.Phantom"><img src="assets/phantom/footer/tryhackme.svg" alt="TryHackMe" width="22%"></a>
+<a href="https://profile.hackthebox.com/"><img src="assets/phantom/footer/htb.svg" alt="Hack The Box" width="22%"></a>
+<a href="https://portswigger.net/users/youraccount/personaldetails"><img src="assets/phantom/footer/portswigger.svg" alt="PortSwigger" width="22%"></a>
+<a href="https://learn.cylabacademy.org/profile"><img src="assets/phantom/footer/picoctf.svg" alt="picoCTF" width="22%"></a>
+</p>
+
+😊 ***I enjoy meeting people who share my interest in networking and security. Feel free to say hello!***
+
+## 👀 Visitor Count
+
+<img src="assets/phantom/footer/hackers.svg" width="350" alt="Daily profile view snapshot">
+
+<img src="https://komarev.com/ghpvc/?username=nullphantom26&amp;color=126964&amp;style=flat-square&amp;label=Views&amp;abbreviated=false" alt="Profile views"> · <sub>Hacker digits refresh daily.</sub>

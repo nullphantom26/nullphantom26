@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378" height="110" viewBox="0 0 378 110" font-family="DejaVu Sans,sans-serif"><g transform="translate(0,6)">
+<ellipse cx="27" cy="99" rx="22" ry="3" fill="#192734"/>
+<path fill="#1e3043" stroke="#42576c" stroke-width="2" d="M12 60H42V91H31L27 75L23 91H12Z"/>
+<path fill="#4df6cd" d="M9 91H23V96H6V93H9ZM31 91H45V93H48V96H31Z"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.4s" begin="-0.0s" repeatCount="indefinite"/>
+<path fill="#182637" stroke="#4df6cd" stroke-width="1.7" d="M5 28V17H9V10H14V5H21V2H33V5H40V10H45V17H49V35L43 41L51 50V65H3V50L11 41L5 35Z"/>
+<path fill="#080e19" d="M10 23L17 15L27 12L37 15L44 23V33L36 40H18L10 33Z"/>
+<path stroke="#4df6cd" stroke-width="3" d="M15 25l8 2m8 0l8 -2"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.7;.72;.74;1" dur="3.0s" repeatCount="indefinite"/></path>
+<path d="M22 34h10" stroke="#65758b" stroke-width="2"/>
+<rect x="8" y="41" width="38" height="33" rx="3" fill="#111c2a" stroke="#4df6cd" stroke-width="2"/>
+<text x="27" y="67" font-size="26" font-weight="bold" font-family="DejaVu Sans Mono,monospace" text-anchor="middle" fill="#4df6cd">0</text>
+<path fill="#748ba4" d="M3 53H12V62H3ZM42 53H51V62H42Z"/>
+</g></g><g transform="translate(54,6)">
+<ellipse cx="27" cy="99" rx="22" ry="3" fill="#192734"/>
+<path fill="#1e3043" stroke="#42576c" stroke-width="2" d="M12 60H42V91H31L27 75L23 91H12Z"/>
+<path fill="#67c8ff" d="M9 91H23V96H6V93H9ZM31 91H45V93H48V96H31Z"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.4s" begin="-0.28s" repeatCount="indefinite"/>
+<path fill="#182637" stroke="#67c8ff" stroke-width="1.7" d="M5 28V17H9V10H14V5H21V2H33V5H40V10H45V17H49V35L43 41L51 50V65H3V50L11 41L5 35Z"/>
+<path fill="#080e19" d="M10 23L17 15L27 12L37 15L44 23V33L36 40H18L10 33Z"/>
+<path stroke="#67c8ff" stroke-width="3" d="M15 25l8 2m8 0l8 -2"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.7;.72;.74;1" dur="3.23s" repeatCount="indefinite"/></path>
+<path d="M22 34h10" stroke="#65758b" stroke-width="2"/>
+<rect x="8" y="41" width="38" height="33" rx="3" fill="#111c2a" stroke="#67c8ff" stroke-width="2"/>
+<text x="27" y="67" font-size="26" font-weight="bold" font-family="DejaVu Sans Mono,monospace" text-anchor="middle" fill="#67c8ff">0</text>
+<path fill="#748ba4" d="M3 53H12V62H3ZM42 53H51V62H42Z"/>
+</g></g><g transform="translate(108,6)">
+<ellipse cx="27" cy="99" rx="22" ry="3" fill="#192734"/>
+<path fill="#1e3043" stroke="#42576c" stroke-width="2" d="M12 60H42V91H31L27 75L23 91H12Z"/>
+<path fill="#a697ff" d="M9 91H23V96H6V93H9ZM31 91H45V93H48V96H31Z"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.4s" begin="-0.56s" repeatCount="indefinite"/>
+<path fill="#182637" stroke="#a697ff" stroke-width="1.7" d="M5 28V17H9V10H14V5H21V2H33V5H40V10H45V17H49V35L43 41L51 50V65H3V50L11 41L5 35Z"/>
+<path fill="#080e19" d="M10 23L17 15L27 12L37 15L44 23V33L36 40H18L10 33Z"/>
+<path stroke="#a697ff" stroke-width="3" d="M15 25l8 2m8 0l8 -2"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.7;.72;.74;1" dur="3.46s" repeatCount="indefinite"/></path>
+<path d="M22 34h10" stroke="#65758b" stroke-width="2"/>
+<rect x="8" y="41" width="38" height="33" rx="3" fill="#111c2a" stroke="#a697ff" stroke-width="2"/>
+<text x="27" y="67" font-size="26" font-weight="bold" font-family="DejaVu Sans Mono,monospace" text-anchor="middle" fill="#a697ff">0</text>
+<path fill="#748ba4" d="M3 53H12V62H3ZM42 53H51V62H42Z"/>
+</g></g><g transform="translate(162,6)">
+<ellipse cx="27" cy="99" rx="22" ry="3" fill="#192734"/>
+<path fill="#1e3043" stroke="#42576c" stroke-width="2" d="M12 60H42V91H31L27 75L23 91H12Z"/>
+<path fill="#5de8ef" d="M9 91H23V96H6V93H9ZM31 91H45V93H48V96H31Z"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.4s" begin="-0.8400000000000001s" repeatCount="indefinite"/>
+<path fill="#182637" stroke="#5de8ef" stroke-width="1.7" d="M5 28V17H9V10H14V5H21V2H33V5H40V10H45V17H49V35L43 41L51 50V65H3V50L11 41L5 35Z"/>
+<path fill="#080e19" d="M10 23L17 15L27 12L37 15L44 23V33L36 40H18L10 33Z"/>
+<path stroke="#5de8ef" stroke-width="3" d="M15 25l8 2m8 0l8 -2"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.7;.72;.74;1" dur="3.69s" repeatCount="indefinite"/></path>
+<path d="M22 34h10" stroke="#65758b" stroke-width="2"/>
+<rect x="8" y="41" width="38" height="33" rx="3" fill="#111c2a" stroke="#5de8ef" stroke-width="2"/>
+<text x="27" y="67" font-size="26" font-weight="bold" font-family="DejaVu Sans Mono,monospace" text-anchor="middle" fill="#5de8ef">0</text>
+<path fill="#748ba4" d="M3 53H12V62H3ZM42 53H51V62H42Z"/>
+</g></g><g transform="translate(216,6)">
+<ellipse cx="27" cy="99" rx="22" ry="3" fill="#192734"/>
+<path fill="#1e3043" stroke="#42576c" stroke-width="2" d="M12 60H42V91H31L27 75L23 91H12Z"/>
+<path fill="#67ec9c" d="M9 91H23V96H6V93H9ZM31 91H45V93H48V96H31Z"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.4s" begin="-1.12s" repeatCount="indefinite"/>
+<path fill="#182637" stroke="#67ec9c" stroke-width="1.7" d="M5 28V17H9V10H14V5H21V2H33V5H40V10H45V17H49V35L43 41L51 50V65H3V50L11 41L5 35Z"/>
+<path fill="#080e19" d="M10 23L17 15L27 12L37 15L44 23V33L36 40H18L10 33Z"/>
+<path stroke="#67ec9c" stroke-width="3" d="M15 25l8 2m8 0l8 -2"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.7;.72;.74;1" dur="3.92s" repeatCount="indefinite"/></path>
+<path d="M22 34h10" stroke="#65758b" stroke-width="2"/>
+<rect x="8" y="41" width="38" height="33" rx="3" fill="#111c2a" stroke="#67ec9c" stroke-width="2"/>
+<text x="27" y="67" font-size="26" font-weight="bold" font-family="DejaVu Sans Mono,monospace" text-anchor="middle" fill="#67ec9c">0</text>
+<path fill="#748ba4" d="M3 53H12V62H3ZM42 53H51V62H42Z"/>
+</g></g><g transform="translate(270,6)">
+<ellipse cx="27" cy="99" rx="22" ry="3" fill="#192734"/>
+<path fill="#1e3043" stroke="#42576c" stroke-width="2" d="M12 60H42V91H31L27 75L23 91H12Z"/>
+<path fill="#67c8ff" d="M9 91H23V96H6V93H9ZM31 91H45V93H48V96H31Z"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.4s" begin="-1.4000000000000001s" repeatCount="indefinite"/>
+<path fill="#182637" stroke="#67c8ff" stroke-width="1.7" d="M5 28V17H9V10H14V5H21V2H33V5H40V10H45V17H49V35L43 41L51 50V65H3V50L11 41L5 35Z"/>
+<path fill="#080e19" d="M10 23L17 15L27 12L37 15L44 23V33L36 40H18L10 33Z"/>
+<path stroke="#67c8ff" stroke-width="3" d="M15 25l8 2m8 0l8 -2"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.7;.72;.74;1" dur="4.15s" repeatCount="indefinite"/></path>
+<path d="M22 34h10" stroke="#65758b" stroke-width="2"/>
+<rect x="8" y="41" width="38" height="33" rx="3" fill="#111c2a" stroke="#67c8ff" stroke-width="2"/>
+<text x="27" y="67" font-size="26" font-weight="bold" font-family="DejaVu Sans Mono,monospace" text-anchor="middle" fill="#67c8ff">0</text>
+<path fill="#748ba4" d="M3 53H12V62H3ZM42 53H51V62H42Z"/>
+</g></g><g transform="translate(324,6)">
+<ellipse cx="27" cy="99" rx="22" ry="3" fill="#192734"/>
+<path fill="#1e3043" stroke="#42576c" stroke-width="2" d="M12 60H42V91H31L27 75L23 91H12Z"/>
+<path fill="#4df6cd" d="M9 91H23V96H6V93H9ZM31 91H45V93H48V96H31Z"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.4s" begin="-1.6800000000000002s" repeatCount="indefinite"/>
+<path fill="#182637" stroke="#4df6cd" stroke-width="1.7" d="M5 28V17H9V10H14V5H21V2H33V5H40V10H45V17H49V35L43 41L51 50V65H3V50L11 41L5 35Z"/>
+<path fill="#080e19" d="M10 23L17 15L27 12L37 15L44 23V33L36 40H18L10 33Z"/>
+<path stroke="#4df6cd" stroke-width="3" d="M15 25l8 2m8 0l8 -2"><animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.7;.72;.74;1" dur="4.38s" repeatCount="indefinite"/></path>
+<path d="M22 34h10" stroke="#65758b" stroke-width="2"/>
+<rect x="8" y="41" width="38" height="33" rx="3" fill="#111c2a" stroke="#4df6cd" stroke-width="2"/>
+<text x="27" y="67" font-size="26" font-weight="bold" font-family="DejaVu Sans Mono,monospace" text-anchor="middle" fill="#4df6cd">0</text>
+<path fill="#748ba4" d="M3 53H12V62H3ZM42 53H51V62H42Z"/>
+</g></g></svg>

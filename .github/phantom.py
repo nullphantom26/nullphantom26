@@ -241,7 +241,7 @@ def build(data):
    n=r['name']
    cards.append(f'<a href="https://github.com/{user}/{n}">'+img('repo'+str(i),card(r),n,'49%')+'</a>')
   if cards:parts[2:2]=['## Recently updated repositories','<p align="center">\n'+'\n'.join(cards)+'\n</p>']
- parts+=[f'<p align="center"><a href="https://github.com/{user}?tab=repositories"><b>Explore all repositories →</b></a></p>',end]
+ parts+=[f'<p align="center"><a href="https://github.com/{user}?tab=repositories"><img src="assets/phantom/footer/explore.svg" alt="Explore all repositories" width="245"></a></p>',end]
  return '\n\n'.join(parts),files
 def save(page,files):
  for name,content in files.items():
