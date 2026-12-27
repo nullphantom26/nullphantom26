@@ -1,50 +1,14 @@
-<p align="center"><img src="assets/brand/banner.png" width="82%" alt="Networking, Ethical Hacking and Offensive Security"></p>
+<img src="assets/phantom/v2-banner.svg" width="100%" alt="Null Phantom • Networking / Offensive Security / Ethical Hacking">
 
-<p align="center">
-  <img src="assets/brand/logo.webp" width="15%" alt="Null Phantom"> &nbsp; <img src="assets/brand/name.svg" width="69%" alt="NULLPHANTOM">
-</p>
-<p align="center"><strong>Ayush Jakhmola &nbsp; / &nbsp; Cybersecurity Researcher</strong></p>
+<img src="assets/phantom/v2-intro.svg" width="100%" alt="Hi, I’m Ayush Jakhmola">
 
-My work in **networking, offensive security, and ethical hacking** focuses on how traffic moves across network boundaries and how applications enforce access controls. I analyze TCP/IP traffic, assess network segmentation, and test web APIs for authorization flaws. I use packet captures and HTTP responses to document findings and verify fixes.
+## About Me
 
-## Networking
+I build networks in Cisco Packet Tracer and analyze traffic in Wireshark. I also study how web applications manage sessions and control access.
 
-<p>
-<img src="assets/tools/wireshark.svg" width="44" height="44" alt="Wireshark" title="Wireshark"> &nbsp;
-<img src="assets/tools/nmap.svg" width="44" height="44" alt="Nmap" title="Nmap"> &nbsp;
-<img src="assets/tools/cisco.svg" width="44" height="44" alt="Cisco Packet Tracer" title="Cisco Packet Tracer"> &nbsp;
-<img src="assets/tools/tcpdump.svg" width="44" height="44" alt="tcpdump" title="tcpdump"> &nbsp;
-<img src="assets/tools/ettercap.svg" width="44" height="44" alt="Ettercap" title="Ettercap"> &nbsp;
-<img src="assets/tools/hping3.svg" width="44" height="44" alt="hping3" title="hping3"> &nbsp;
-<img src="assets/tools/netdiscover.svg" width="44" height="44" alt="Netdiscover" title="Netdiscover">
-</p>
+📖 **Currently learning** &nbsp; DNS, email protocols and Linux services
 
-## Offensive security & ethical hacking
-
-<p>
-<img src="assets/tools/burpsuite.svg" width="44" height="44" alt="Burp Suite" title="Burp Suite"> &nbsp;
-<img src="assets/tools/metasploit-framework.svg" width="44" height="44" alt="Metasploit" title="Metasploit"> &nbsp;
-<img src="assets/tools/hydra.svg" width="44" height="44" alt="Hydra" title="Hydra"> &nbsp;
-<img src="assets/tools/zaproxy.svg" width="44" height="44" alt="OWASP ZAP" title="OWASP ZAP"> &nbsp;
-<img src="assets/tools/gobuster.svg" width="44" height="44" alt="Gobuster" title="Gobuster"> &nbsp;
-<img src="assets/tools/ffuf.svg" width="44" height="44" alt="ffuf" title="ffuf"> &nbsp;
-<img src="assets/tools/sqlmap.svg" width="44" height="44" alt="sqlmap" title="sqlmap"> &nbsp;
-<img src="assets/tools/john.svg" width="44" height="44" alt="John the Ripper" title="John the Ripper"> &nbsp;
-<img src="assets/tools/hashcat.svg" width="44" height="44" alt="Hashcat" title="Hashcat"> &nbsp;
-<img src="assets/tools/nikto.svg" width="44" height="44" alt="Nikto" title="Nikto">
-</p>
-
-## Scripting & systems
-
-<img src="https://skillicons.dev/icons?i=bash,py,linux,flask,sqlite,docker,git" height="42" alt="Bash, Python, Linux, Flask, SQLite, Docker and Git">
-
-## Study platforms
-
-<p align="center">
-<a href="https://tryhackme.com/p/Null.Phantom"><img src="https://img.shields.io/badge/TryHackMe-Null.Phantom-141c26?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white&amp;labelColor=972537" alt="TryHackMe · Null.Phantom"></a> &nbsp;
-<a href="https://profile.hackthebox.com/profile/01a23d04-800d-7027-9869-603f29eac6fc"><img src="https://img.shields.io/badge/Hack%20The%20Box-nullphantom26-141c26?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9fef00&amp;labelColor=213342" alt="Hack The Box · nullphantom26"></a>
-</p>
-
+🗂️ **Currently working on** &nbsp; Network topologies and packet analysis
 
 <!-- nullphantom:start -->
 
@@ -60,7 +24,7 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 <details open>
 <summary><h2>Languages and Tools</h2></summary><br>
 
-<img src="assets/phantom/tools.svg?v=281a2ac28216" width="100%" alt="Python, Bash, JavaScript, HTML, CSS, Wireshark, tcpdump, Packet Tracer, ping, dig, Linux, Git, Docker, VirtualBox, SSH">
+<img src="assets/phantom/tools.svg?v=5c76830f405f" width="100%" alt="Python, Bash, JavaScript, HTML, CSS, Wireshark, Nmap, Cisco Packet Tracer, tcpdump, Ettercap, hping3, Netdiscover, ping, dig, Burp Suite, Metasploit, Hydra, OWASP ZAP, Gobuster, ffuf, sqlmap, John the Ripper, Hashcat, Nikto, Linux, Docker, Git, VirtualBox, SSH, Flask, SQLite">
 
 </details>
 
@@ -85,7 +49,7 @@ My work in **networking, offensive security, and ethical hacking** focuses on ho
 <!-- phantom-connect -->
 <p align="center">
 <a href="https://tryhackme.com/p/Null.Phantom"><img src="assets/phantom/footer/tryhackme.svg" alt="TryHackMe" width="22%"></a>
-<a href="https://profile.hackthebox.com/"><img src="assets/phantom/footer/htb.svg" alt="Hack The Box" width="22%"></a>
+<a href="https://profile.hackthebox.com/profile/01a23d04-800d-7027-9869-603f29eac6fc"><img src="assets/phantom/footer/htb.svg" alt="Hack The Box" width="22%"></a>
 <a href="https://portswigger.net/users/youraccount/personaldetails"><img src="assets/phantom/footer/portswigger.svg" alt="PortSwigger" width="22%"></a>
 <a href="https://learn.cylabacademy.org/profile"><img src="assets/phantom/footer/picoctf.svg" alt="picoCTF" width="22%"></a>
 </p>

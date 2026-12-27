@@ -194,33 +194,9 @@ def dashboard(repos,days,demo=False):
 def card(r):
  name=r['name']
  lang=r['languages']['edges']
- return svg(104,box(0,0,440,104)+'<g class="beam">'+box(0,0,88,2,cyan,1)+'</g>'+t(19,37,'▣',21,cyan)+t(49,37,name if len(name)<33 else name[:30]+'…',17,blue,1)+dot(25,75,cyan)+t(40,80,lang[0]['node']['name'] if lang else 'Repository',14,muted)+t(420,80,f"☆  {r['stargazerCount']}      Forks  {r['forkCount']}",14,muted,0,'end'),440)
+ return svg(104,box(0,0,440,104)+'<g class="beam">'+box(0,0,88,2,cyan,1)+'</g>'+t(19,37,'▣',21,cyan)+t(49,37,name if len(name)<33 else name[:30]+'…',17,blue,1)+dot(25,75,cyan)+t(40,80,{'packet-tracer-topologies':'Star, mesh, tree and hybrid layouts','packet-tracer-networking':'LAN, WLAN, MAN, WAN and PAN'}.get(name,lang[0]['node']['name'] if lang else 'Repository'),14,muted)+t(420,80,f"☆  {r['stargazerCount']}      Forks  {r['forkCount']}",14,muted,0,'end'),440)
 def tools():
- groups=[('Programming, markup and scripting','Python Bash JavaScript HTML CSS'),('Networking and packet analysis','Wireshark tcpdump Packet-Tracer ping dig'),('Linux and development tools','Linux Git Docker VirtualBox SSH')]
- icons=[
- '<path fill="#5096ce" d="M12 19V9Q12 2 24 2T36 9V20Q36 24 31 24H18Q10 24 10 34H7Q1 34 1 23T8 12H24V10H12Z"/>'+dot(18,7,white,2),
- box(2,5,44,38,'#243a40',7)+t(24,31,'>_',22,'#72efac',1,'middle',True),
- box(3,3,42,42,'#f7dc46',3)+t(41,39,'JS',23,'#151721',1,'end'),
- *['<path d="M4 3H44L40 41L24 46L8 41Z" fill="'+c+'"/>'+t(24,34,n,30,white,1,'middle') for c,n in [('#f16638','5'),('#348ee3','3')]],
- '<path fill="#58baff" d="M1 41Q16 9 46 4Q30 19 42 41Z"/><path d="M4 40Q17 12 43 6" fill="none" stroke="#b6eeff" stroke-width="3"/>',
- '<path stroke="#56e1c9" stroke-width="3" fill="none" d="M0 26H10L16 13L23 39L30 6L35 26H48"/>',
- '<path stroke="#55ccf2" stroke-width="3" fill="none" d="M24 11L7 37H41Z"/>'+''.join(dot(x,y,'#70c8fa',7) for x,y in [(24,10),(8,37),(40,37)]),
- dot(24,24,'#24394b',22)+dot(24,24,'#6ae4af',15)+dot(24,24,'#24394b',12)+dot(24,24,'#6ae4af',5),
- '<circle cx="19" cy="19" r="15" stroke="#b29aff" stroke-width="4" fill="none"/><path d="M30 30L44 44" stroke="#b29aff" stroke-width="6"/>'+t(19,23,'A',13,white,1,'middle'),
- dot(24,14,'#253143',13)+dot(24,29,'#253143',18)+dot(24,30,white,13)+dot(20,12,white,3)+dot(28,12,white,3)+box(18,15,12,5,'#ffc548',3)+box(6,39,16,6,'#ffc548',3)+box(26,39,16,6,'#ffc548',3),
- '<path fill="#f25639" d="M24 0L48 24L24 48L0 24Z"/><path stroke="#fff" stroke-width="3" d="M13 11L33 31M20 18V35"/>'+dot(20,18,white,4)+dot(20,35,white,4)+dot(33,31,white,4),
- ''.join(box(3+8*i,21-8*j,7,7,'#349dfb',1) for i in range(5) for j in range([1,2,3,2,1][i]))+'<path fill="#349dfb" d="M1 30H39L45 22L48 28L42 32Q14 56 1 30"/>',
- '<path fill="#558dd1" d="M24 1L45 12V36L24 47L3 36V12Z"/><path stroke="#c7e4ff" stroke-width="2" fill="none" d="M3 12L24 24L45 12M24 24V47"/>',
- '<rect x="12" y="4" width="24" height="32" rx="12" stroke="#77e4bd" stroke-width="4" fill="none"/>'+box(6,20,36,25,'#77e4bd',5)+dot(24,31,'#122434',4)]
- icons[0]+='<g transform="rotate(180 24 24)">'+icons[0].replace('#5096ce','#ffd65c')+'</g>'
- s=''
- for j,(title,names) in enumerate(groups):
-  y=149*j
-  s+=t(3,y+23,title,19,white,1)+box(0,y+40,900,94,'#384453',1)
-  for i,name in enumerate(names.split()):
-   x=180*i
-   s+=box(x+1,y+41,179 if i<4 else 178,92,'#0d1117' if j!=1 else '#141c26',0)+f'<g transform="translate({x+66} {y+50})"><g class="lift" style="animation-delay:-{(15-j*5-i)*.16}s">'+icons[j*5+i]+'</g></g>'+t(x+90,y+121,name.replace('-',' '),15,white,0,'middle')
- return svg(447,s)
+ return Path('assets/phantom/tools.svg').read_text()
 begin='<!-- nullphantom:start -->'
 end='<!-- nullphantom:end -->'
 def build(data):
@@ -229,7 +205,7 @@ def build(data):
   path='assets/phantom/'+name+'.svg'
   files[path]=content
   return f'<img src="{path}?v={hashlib.sha256(content.encode()).hexdigest()[:12]}" width="{width}" alt="{escape(alt)}">'
- parts=[begin,img('terminal',terminal(),'NullPhantom • Linux, networking and web security'),'<details open>\n<summary><h2>Languages and Tools</h2></summary><br>',img('tools',tools(),'Python, Bash, JavaScript, HTML, CSS, Wireshark, tcpdump, Packet Tracer, ping, dig, Linux, Git, Docker, VirtualBox, SSH'),'</details>']
+ parts=[begin,img('terminal',terminal(),'NullPhantom • Linux, networking and web security'),'<details open>\n<summary><h2>Languages and Tools</h2></summary><br>',img('tools',tools(),'Python, Bash, JavaScript, HTML, CSS, Wireshark, Nmap, Cisco Packet Tracer, tcpdump, Ettercap, hping3, Netdiscover, ping, dig, Burp Suite, Metasploit, Hydra, OWASP ZAP, Gobuster, ffuf, sqlmap, John the Ripper, Hashcat, Nikto, Linux, Docker, Git, VirtualBox, SSH, Flask, SQLite'),'</details>']
  if data:
   repos,days=data
   parts.extend(['## Stats and Activity',img('dashboard',dashboard(repos,days),'Public projects, languages and 30-day contributions')])
