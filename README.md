@@ -17,8 +17,8 @@ I build networks in Cisco Packet Tracer and analyze traffic in Wireshark. I also
 ## Recently updated repositories
 
 <p align="center">
-<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img src="assets/phantom/repo0.svg?v=f88c7c18c808" width="49%" alt="packet-tracer-topologies"></a>
-<a href="https://github.com/nullphantom26/packet-tracer-networking"><img src="assets/phantom/repo1.svg?v=5dfd4d825f88" width="49%" alt="packet-tracer-networking"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img src="assets/phantom/repo0.svg?v=831b7b03636f" width="49%" alt="packet-tracer-topologies"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-networking"><img src="assets/phantom/repo1.svg?v=d7cd7a7d5e2b" width="49%" alt="packet-tracer-networking"></a>
 </p>
 
 <details open>
@@ -30,9 +30,9 @@ I build networks in Cisco Packet Tracer and analyze traffic in Wireshark. I also
 
 ## Stats and Activity
 
-<img src="assets/phantom/dashboard.svg?v=363b9d8273e8" width="100%" alt="Public projects, languages and 30-day contributions">
+<img src="assets/phantom/dashboard.svg?v=96fb1484e0be" width="100%" alt="Public projects, languages and 30-day contributions">
 
-<img src="assets/phantom/terrain.svg?v=3d32f55cf767" width="100%" alt="3D contributions, last 30 days">
+<img src="assets/phantom/terrain.svg?v=a9b34769726a" width="100%" alt="3D contributions, last 30 days">
 
 <p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="assets/phantom/footer/explore.svg" alt="Explore all repositories" width="245"></a></p>
 
