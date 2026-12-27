@@ -1,10 +1,10 @@
 <img src="assets/phantom/v2-banner.svg" width="100%" alt="Null Phantom • Networking / Offensive Security / Ethical Hacking">
 
-<img src="assets/phantom/v2-intro.svg" width="100%" alt="Hi, I’m Ayush Jakhmola">
+<img src="assets/phantom/ayush-name.svg" width="100%" alt="Ayush Jakhmola">
 
 ## About Me
 
-🛡️ I’m **Ayush Jakhmola**, a **cybersecurity researcher** who goes by **NullPhantom**. I use packet captures and small labs to understand how systems communicate and where security controls can fail.
+🛡️ I’m a **cybersecurity researcher** who goes by **NullPhantom**. I use packet captures and small labs to understand how systems communicate and where security controls can fail.
 
 ### 📚 I’m currently learning
 
@@ -13,11 +13,13 @@
 - 🧭 **Ethical hacking** — defining scope, documenting findings and verifying fixes
 - 🤖 **AI red teaming** — how AI systems respond to conflicting instructions and handle sensitive information
 
-### 💻 I’m working on
+### 💻 Current Projects
 
-- Building [networking labs](https://github.com/nullphantom26/packet-tracer-networking) in Cisco Packet Tracer
-- Documenting [network topologies](https://github.com/nullphantom26/packet-tracer-topologies) and comparing how devices forward traffic
-- Automating everyday Linux tasks with Bash and Python
+| Project | Focus |
+| :--- | :--- |
+| **[Networking Labs](https://github.com/nullphantom26/packet-tracer-networking)** | Building wired and wireless networks in Cisco Packet Tracer. |
+| **[Network Topologies](https://github.com/nullphantom26/packet-tracer-topologies)** | Comparing how traffic flows through star, mesh and hybrid networks. |
+| **Linux Automation** | Writing Bash and Python scripts to organize files and inspect running services. |
 
 ### 🎯 Career Goals
 
