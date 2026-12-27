@@ -214,6 +214,8 @@ end='<!-- nullphantom:end -->'
 def build(data):
  files={}
  def img(name,content,alt,width='100%'):
+  if name=='dashboard':
+   name='stats-'+hashlib.sha256(content.encode()).hexdigest()[:16]
   path='assets/phantom/'+name+'.svg'
   files[path]=content
   return f'<img src="{path}?v={hashlib.sha256(content.encode()).hexdigest()[:12]}" width="{width}" alt="{escape(alt)}">'
@@ -237,6 +239,10 @@ def save(page,files):
   p.parent.mkdir(exist_ok=True,parents=True)
   p.write_text(content)
  Path('README.md').write_bytes(page.encode())
+ if any(k.startswith('assets/phantom/stats-') for k in files):
+  for p in Path('assets/phantom').glob('stats-*.svg'):
+   if p.as_posix() not in files and re.fullmatch(r'stats-[0-9a-f]{16}\.svg',p.name) and hashlib.sha256(p.read_bytes()).hexdigest()[:16]==p.stem[6:]:
+    p.unlink()
 if __name__=='__main__':
  page=Path('README.md').read_bytes().decode()
  if page.count(begin)!=1 or page.count(end)!=1 or page.index(begin)>page.index(end):raise ValueError('Check profile markers')

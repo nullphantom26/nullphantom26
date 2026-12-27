@@ -46,7 +46,7 @@
 
 ## Stats and Activity
 
-<img src="assets/phantom/dashboard.svg?v=87a525030a5f" width="100%" alt="Public projects, languages and 30-day contributions">
+<img src="assets/phantom/stats-87a525030a5fdb9b.svg" width="100%" alt="Public projects, languages and 30-day contributions">
 
 <img src="assets/phantom/terrain.svg?v=74567b30c12c" width="100%" alt="3D contributions, last 30 days">
 
