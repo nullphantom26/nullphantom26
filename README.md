@@ -4,11 +4,32 @@
 
 ## About Me
 
-I build networks in Cisco Packet Tracer and analyze traffic in Wireshark. I also study how web applications manage sessions and control access.
+🛡️ I’m **Ayush Jakhmola**, a **cybersecurity researcher** who goes by **NullPhantom**. I use packet captures and small labs to understand how systems communicate and where security controls can fail.
 
-📖 **Currently learning** &nbsp; DNS, email protocols and Linux services
+### 📚 I’m currently learning
 
-🗂️ **Currently working on** &nbsp; Network topologies and packet analysis
+- 🌐 **Networking** — TCP/IP, subnetting, routing and packet analysis
+- 🔐 **Offensive security** — how to assess network and web application security in controlled labs
+- 🧭 **Ethical hacking** — defining scope, documenting findings and verifying fixes
+- 🤖 **AI red teaming** — how AI systems respond to conflicting instructions and handle sensitive information
+
+### 💻 I’m working on
+
+- Building [networking labs](https://github.com/nullphantom26/packet-tracer-networking) in Cisco Packet Tracer
+- Documenting [network topologies](https://github.com/nullphantom26/packet-tracer-topologies) and comparing how devices forward traffic
+- Automating everyday Linux tasks with Bash and Python
+
+### 🎯 Career Goals
+
+- Become a **Cybersecurity Engineer**.
+- Specialize in **offensive security** and join a **Red Team**.
+
+### 💬 Ask Me About
+
+- Networking
+- Security
+- Ethical hacking
+- Cybersecurity research
 
 <!-- nullphantom:start -->
 
@@ -21,12 +42,9 @@ I build networks in Cisco Packet Tracer and analyze traffic in Wireshark. I also
 <a href="https://github.com/nullphantom26/packet-tracer-networking"><img src="assets/phantom/repo1.svg?v=d7cd7a7d5e2b" width="49%" alt="packet-tracer-networking"></a>
 </p>
 
-<details open>
-<summary><h2>Languages and Tools</h2></summary><br>
+## Languages and Tools
 
-<img src="assets/phantom/tools.svg?v=631a0f5bd49e" width="100%" alt="Python, Bash, JavaScript, HTML, CSS, Wireshark, Nmap, Cisco Packet Tracer, tcpdump, Ettercap, hping3, Netdiscover, ping, dig, Burp Suite, Metasploit, Hydra, OWASP ZAP, Gobuster, ffuf, sqlmap, John the Ripper, Hashcat, Nikto, Linux, Docker, Git, VirtualBox, SSH, Flask, SQLite">
-
-</details>
+<img src="assets/phantom/security-tools-31.svg?v=631a0f5bd49e" width="100%" alt="Python, Bash, JavaScript, HTML, CSS, Wireshark, Nmap, Cisco Packet Tracer, tcpdump, Ettercap, hping3, Netdiscover, ping, dig, Burp Suite, Metasploit, Hydra, OWASP ZAP, Gobuster, ffuf, sqlmap, John the Ripper, Hashcat, Nikto, Linux, Docker, Git, VirtualBox, SSH, Flask, SQLite">
 
 ## Stats and Activity
 

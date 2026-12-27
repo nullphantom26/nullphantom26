@@ -196,7 +196,7 @@ def card(r):
  lang=r['languages']['edges']
  return svg(104,box(0,0,440,104)+'<g class="beam">'+box(0,0,88,2,cyan,1)+'</g>'+t(19,37,'▣',21,cyan)+t(49,37,name if len(name)<33 else name[:30]+'…',17,blue,1)+dot(25,75,cyan)+t(40,80,{'packet-tracer-topologies':'Star, mesh, tree and hybrid layouts','packet-tracer-networking':'LAN, WLAN, MAN, WAN and PAN'}.get(name,lang[0]['node']['name'] if lang else 'Repository'),14,muted)+t(420,80,f"☆  {r['stargazerCount']}      Forks  {r['forkCount']}",14,muted,0,'end'),440)
 def tools():
- return Path('assets/phantom/tools.svg').read_text()
+ return Path('assets/phantom/security-tools-31.svg').read_text()
 begin='<!-- nullphantom:start -->'
 end='<!-- nullphantom:end -->'
 def build(data):
@@ -205,7 +205,7 @@ def build(data):
   path='assets/phantom/'+name+'.svg'
   files[path]=content
   return f'<img src="{path}?v={hashlib.sha256(content.encode()).hexdigest()[:12]}" width="{width}" alt="{escape(alt)}">'
- parts=[begin,img('terminal',terminal(),'NullPhantom • Linux, networking and web security'),'<details open>\n<summary><h2>Languages and Tools</h2></summary><br>',img('tools',tools(),'Python, Bash, JavaScript, HTML, CSS, Wireshark, Nmap, Cisco Packet Tracer, tcpdump, Ettercap, hping3, Netdiscover, ping, dig, Burp Suite, Metasploit, Hydra, OWASP ZAP, Gobuster, ffuf, sqlmap, John the Ripper, Hashcat, Nikto, Linux, Docker, Git, VirtualBox, SSH, Flask, SQLite'),'</details>']
+ parts=[begin,img('terminal',terminal(),'NullPhantom • Linux, networking and web security'),'## Languages and Tools',img('security-tools-31',tools(),'Python, Bash, JavaScript, HTML, CSS, Wireshark, Nmap, Cisco Packet Tracer, tcpdump, Ettercap, hping3, Netdiscover, ping, dig, Burp Suite, Metasploit, Hydra, OWASP ZAP, Gobuster, ffuf, sqlmap, John the Ripper, Hashcat, Nikto, Linux, Docker, Git, VirtualBox, SSH, Flask, SQLite')]
  if data:
   repos,days=data
   parts.extend(['## Stats and Activity',img('dashboard',dashboard(repos,days),'Public projects, languages and 30-day contributions')])
