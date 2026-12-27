@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="88" viewBox="0 0 850 88" font-family="DejaVu Sans, sans-serif">
+<title>Linux Automation — Organizing files and checking Linux services with Bash and Python.</title>
+<rect x="1" y="1" width="848" height="86" rx="12" fill="#101923" stroke="#253543"/>
+<rect x="16" y="14" width="60" height="60" rx="13" fill="#103039"/>
+<g transform="translate(26 25)" stroke="#57f2e7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="1" y="4" width="38" height="31" rx="5"/><path d="M9 13L16 20L9 27"/><path d="M21 27h9"><animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></path></g>
+<text x="96" y="36" font-weight="700" font-size="21" fill="#f3f7fc">Linux Automation</text>
+<text x="96" y="64" font-size="17" fill="#c2d0df">Organizing files and checking Linux services with Bash and Python.</text>
+<rect x="19" y="85" width="65" height="2" fill="#47e8db" rx="1"><animate attributeName="x" values="19;765;19" dur="9s" begin="-4s" repeatCount="indefinite"/></rect></svg>

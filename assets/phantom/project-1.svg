@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="88" viewBox="0 0 850 88" font-family="DejaVu Sans, sans-serif">
+<title>Networking Labs — Building wired and wireless networks in Cisco Packet Tracer.</title>
+<rect x="1" y="1" width="848" height="86" rx="12" fill="#101923" stroke="#253543"/>
+<rect x="16" y="14" width="60" height="60" rx="13" fill="#103039"/>
+<g transform="translate(26 25)" stroke="#57f2e7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="3" y="18" width="34" height="13" rx="4"/><path d="M9 18V7M31 18V7M9 25h2m5 0h2m5 0h2"/><path d="M15 12Q20 7 25 12M11 7Q20 -1 29 7"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></path></g>
+<text x="96" y="36" font-weight="700" font-size="21" fill="#f3f7fc">Networking Labs</text>
+<text x="96" y="64" font-size="17" fill="#c2d0df">Building wired and wireless networks in Cisco Packet Tracer.</text><path d="M807 52l16 -16m-16 0h16v16" stroke="#59e5dd" stroke-width="2.3" fill="none"/>
+<rect x="19" y="85" width="65" height="2" fill="#47e8db" rx="1"><animate attributeName="x" values="19;765;19" dur="9s" begin="-0s" repeatCount="indefinite"/></rect></svg>

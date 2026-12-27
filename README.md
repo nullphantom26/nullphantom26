@@ -15,11 +15,11 @@
 
 ### 💻 Current Projects
 
-| Project | Focus |
-| :--- | :--- |
-| **[Networking Labs](https://github.com/nullphantom26/packet-tracer-networking)** | Building wired and wireless networks in Cisco Packet Tracer. |
-| **[Network Topologies](https://github.com/nullphantom26/packet-tracer-topologies)** | Comparing how traffic flows through star, mesh and hybrid networks. |
-| **Linux Automation** | Writing Bash and Python scripts to organize files and inspect running services. |
+<p>
+<a href="https://github.com/nullphantom26/packet-tracer-networking"><img width="100%" src="assets/phantom/project-1.svg" alt="Networking Labs — Building wired and wireless networks in Cisco Packet Tracer."></a><br>
+<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img width="100%" src="assets/phantom/project-2.svg" alt="Network Topologies — Tracing traffic through star, mesh and hybrid networks."></a><br>
+<img width="100%" src="assets/phantom/project-3.svg" alt="Linux Automation — Organizing files and checking Linux services with Bash and Python.">
+</p>
 
 ### 🎯 Career Goals
 
