@@ -24,7 +24,7 @@ I build networks in Cisco Packet Tracer and analyze traffic in Wireshark. I also
 <details open>
 <summary><h2>Languages and Tools</h2></summary><br>
 
-<img src="assets/phantom/tools.svg?v=5c76830f405f" width="100%" alt="Python, Bash, JavaScript, HTML, CSS, Wireshark, Nmap, Cisco Packet Tracer, tcpdump, Ettercap, hping3, Netdiscover, ping, dig, Burp Suite, Metasploit, Hydra, OWASP ZAP, Gobuster, ffuf, sqlmap, John the Ripper, Hashcat, Nikto, Linux, Docker, Git, VirtualBox, SSH, Flask, SQLite">
+<img src="assets/phantom/tools.svg?v=631a0f5bd49e" width="100%" alt="Python, Bash, JavaScript, HTML, CSS, Wireshark, Nmap, Cisco Packet Tracer, tcpdump, Ettercap, hping3, Netdiscover, ping, dig, Burp Suite, Metasploit, Hydra, OWASP ZAP, Gobuster, ffuf, sqlmap, John the Ripper, Hashcat, Nikto, Linux, Docker, Git, VirtualBox, SSH, Flask, SQLite">
 
 </details>
 
