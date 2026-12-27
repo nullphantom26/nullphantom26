@@ -13,18 +13,12 @@
 - 🧭 **Ethical hacking** — defining scope, documenting findings and verifying fixes
 - 🤖 **AI red teaming** — how AI systems respond to conflicting instructions and handle sensitive information
 
-### 💻 Current Projects
+## 🌱 Goals for 2027
 
-<p>
-<a href="https://github.com/nullphantom26/packet-tracer-networking"><img width="100%" src="assets/phantom/project-1.svg" alt="Networking Labs — Building wired and wireless networks in Cisco Packet Tracer."></a><br>
-<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img width="100%" src="assets/phantom/project-2.svg" alt="Network Topologies — Tracing traffic through star, mesh and hybrid networks."></a><br>
-<img width="100%" src="assets/phantom/project-3.svg" alt="Linux Automation — Organizing files and checking Linux services with Bash and Python.">
-</p>
+<img align="right" width="40%" src="assets/phantom/goals-2027.svg" alt="Animated hacker at a terminal">
 
-### 🎯 Career Goals
-
-- Become a **Cybersecurity Engineer**.
-- Specialize in **offensive security** and join a **Red Team**.
+- [ ] Become a **Cybersecurity Engineer**.
+- [ ] Specialize in **offensive security** and join a **Red Team**.
 
 ### 💬 Ask Me About
 
@@ -32,6 +26,8 @@
 - Security
 - Ethical hacking
 - Cybersecurity research
+
+<br clear="right">
 
 <!-- nullphantom:start -->
 
