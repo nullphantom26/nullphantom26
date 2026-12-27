@@ -60,8 +60,8 @@ def install():
  if git('branch','--show-current')!='main' or git('status','--porcelain','--untracked-files=no'):raise SystemExit('Expected a clean main branch')
  readme=Path('README.md')
  workflow=Path('.github/workflows/phantom.yml')
- script=Path('.github/phantom.py')
- counter=Path('.github/phantom_footer.py')
+ script=Path('scripts/phantom.py')
+ counter=Path('scripts/phantom_footer.py')
  if any(p.is_symlink() for p in [readme,script,workflow,base,*base.parents,*workflow.parents]) or base.exists() or counter.exists() or counter.is_symlink():raise SystemExit('Existing footer or unexpected file path')
  page=readme.read_bytes().decode()
  w=workflow.read_text()
@@ -86,7 +86,7 @@ def install():
 
 <img src="{escape(url)}" alt="Profile views"> · <sub>Hacker digits refresh daily.</sub>
 """
- w=w.replace('git add README.md assets/phantom','python3 .github/phantom_footer.py --refresh\n          git add README.md assets/phantom')
+ w=w.replace('git add README.md assets/phantom','python3 scripts/phantom_footer.py --refresh\n          git add README.md assets/phantom')
  code=code.replace(old,new)
  compile(code,str(script),'exec')
  for v in files.values():ET.fromstring(v)

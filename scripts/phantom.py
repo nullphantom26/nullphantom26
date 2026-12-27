@@ -168,13 +168,25 @@ def dashboard(repos,days,demo=False):
   y=90+i*58
   s+=t(25,y,label,16,muted)+t(321,y,n,25,cyan,1,'end')
   if i<2:s+=box(25,y+18,297,1,'#273442',0)
- rows=[('Python','Python'),('Shell','Shell / Bash'),('JavaScript','JavaScript'),('HTML','HTML')]
- rows.append(('Other',None))
- for i,(key,label) in enumerate(rows):
-  pct=100*(counts[key] if label else total-sum(counts[k] for k,_ in rows[:-1]))/total if total else 0
-  y=74+37*i
-  s+=dot(390,y-5,colors[i])+t(405,y,label or key,15)+box(526,y-12,275,11,'#263548',5)+t(878,y,f'{pct:.1f}%' if total else '—',15,muted,0,'end')
-  if pct:s+='<g class="bar">'+box(526,y-12,2.75*pct,11,colors[i],5)+'</g>'
+ # Language share by GitHub-reported bytes, across owned public non-forks.
+ ranked=sorted(((k,n) for k,n in counts.items() if n>0),key=lambda pair:(-pair[1],pair[0]))
+ if not ranked or not total:
+  s+=t(384,122,'No language data reported yet',19,white,1)
+  s+=t(384,154,'Source: GitHub Linguist · Public repositories',15,muted)
+ else:
+  shown=ranked[:5]
+  if total>sum(n for _,n in shown):
+   shown=ranked[:4]
+   shown.append(('Other',total-sum(n for _,n in shown)))
+  palette={'Python':'#63afff','Shell':'#78e4a6','JavaScript':'#f5cf69','HTML':'#ff896b','CSS':'#bc9afa','Other':'#9aadbf'}
+  for i,(key,size) in enumerate(shown):
+   pct=100*size/total
+   y=148+(i-(len(shown)-1)/2)*37
+   label=key if len(key)<=15 else key[:14]+'…'
+   value='<0.1%' if pct<0.05 else f'{pct:.1f}%'
+   color=palette.get(key,colors[i])
+   s+=dot(390,y-5,color)+t(405,y,label,14)+box(544,y-12,252,11,'#263548',5)+t(878,y,value,15,muted,0,'end')
+   s+='<g class="bar">'+box(544,y-12,2.52*pct,11,color,5)+'</g>'
  if days is None:return svg(253,s)
  s+=box(0,265,900,289)+t(24,303,'Contributions',20,white,1)+t(876,303,str(sum(v for _,v in days))+'  /  30 days',17,cyan,1,'end')
  peak=max(4,math.ceil(max(v for _,v in days)/4)*4)
@@ -228,5 +240,10 @@ def save(page,files):
 if __name__=='__main__':
  page=Path('README.md').read_bytes().decode()
  if page.count(begin)!=1 or page.count(end)!=1 or page.index(begin)>page.index(end):raise ValueError('Check profile markers')
- block,files=build(fetch())
+ data=fetch()
+ if os.environ.get('GITHUB_EVENT_NAME')=='push' and not any(r['languages']['totalSize'] for r in data[0]):
+  import time
+  time.sleep(30)
+  data=fetch()
+ block,files=build(data)
  save(page.split(begin)[0]+block+page.split(end)[1],files)
