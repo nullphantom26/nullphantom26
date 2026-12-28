@@ -36,8 +36,9 @@
 ## Recently updated repositories
 
 <p align="center">
-<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img src="assets/phantom/repo0.svg?v=831b7b03636f" width="49%" alt="packet-tracer-topologies"></a>
-<a href="https://github.com/nullphantom26/packet-tracer-networking"><img src="assets/phantom/repo1.svg?v=d7cd7a7d5e2b" width="49%" alt="packet-tracer-networking"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-network-servers"><img src="assets/phantom/repo0.svg?v=eb49c756b9ad" width="49%" alt="packet-tracer-network-servers"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img src="assets/phantom/repo1.svg?v=831b7b03636f" width="49%" alt="packet-tracer-topologies"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-networking"><img src="assets/phantom/repo2.svg?v=d7cd7a7d5e2b" width="49%" alt="packet-tracer-networking"></a>
 </p>
 
 ## Languages and Tools
@@ -46,9 +47,9 @@
 
 ## Stats and Activity
 
-<img src="assets/phantom/stats-eaf3c637510426f1.svg?v=eaf3c6375104" width="100%" alt="Public projects, languages and 30-day contributions">
+<img src="assets/phantom/stats-e28bb87af25f738b.svg?v=e28bb87af25f" width="100%" alt="Public projects, languages and 30-day contributions">
 
-<img src="assets/phantom/terrain.svg?v=2640a2c49a23" width="100%" alt="3D contributions, last 30 days">
+<img src="assets/phantom/terrain.svg?v=fdd1bc097260" width="100%" alt="3D contributions, last 30 days">
 
 <p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="assets/phantom/footer/explore.svg" alt="Explore all repositories" width="245"></a></p>
 
