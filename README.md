@@ -47,9 +47,9 @@
 
 ## Stats and Activity
 
-<img src="assets/phantom/stats-6850b54aa3069646.svg?v=6850b54aa306" width="100%" alt="Public projects, languages and 30-day contributions">
+<img src="assets/phantom/stats-6b914dbdb3dc503c.svg?v=6b914dbdb3dc" width="100%" alt="Public projects, languages and 30-day contributions">
 
-<img src="assets/phantom/terrain.svg?v=f2b549e05057" width="100%" alt="3D contributions, last 30 days">
+<img src="assets/phantom/terrain.svg?v=4f5234f40e1d" width="100%" alt="3D contributions, last 30 days">
 
 <p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="assets/phantom/footer/explore.svg" alt="Explore all repositories" width="245"></a></p>
 
