@@ -36,9 +36,10 @@
 ## Recently updated repositories
 
 <p align="center">
-<a href="https://github.com/nullphantom26/packet-tracer-network-servers"><img src="assets/phantom/repo0.svg?v=0e2ad90681bb" width="49%" alt="packet-tracer-network-servers"></a>
-<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img src="assets/phantom/repo1.svg?v=831b7b03636f" width="49%" alt="packet-tracer-topologies"></a>
-<a href="https://github.com/nullphantom26/packet-tracer-networking"><img src="assets/phantom/repo2.svg?v=d7cd7a7d5e2b" width="49%" alt="packet-tracer-networking"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-switching"><img src="assets/phantom/repo0.svg?v=e7ab06033316" width="49%" alt="packet-tracer-switching"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-network-servers"><img src="assets/phantom/repo1.svg?v=0e2ad90681bb" width="49%" alt="packet-tracer-network-servers"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-topologies"><img src="assets/phantom/repo2.svg?v=831b7b03636f" width="49%" alt="packet-tracer-topologies"></a>
+<a href="https://github.com/nullphantom26/packet-tracer-networking"><img src="assets/phantom/repo3.svg?v=d7cd7a7d5e2b" width="49%" alt="packet-tracer-networking"></a>
 </p>
 
 ## Languages and Tools
@@ -47,9 +48,9 @@
 
 ## Stats and Activity
 
-<img src="assets/phantom/stats-6b914dbdb3dc503c.svg?v=6b914dbdb3dc" width="100%" alt="Public projects, languages and 30-day contributions">
+<img src="assets/phantom/stats-0e268e13e7f2f0a0.svg?v=0e268e13e7f2" width="100%" alt="Public projects, languages and 30-day contributions">
 
-<img src="assets/phantom/terrain.svg?v=4f5234f40e1d" width="100%" alt="3D contributions, last 30 days">
+<img src="assets/phantom/terrain.svg?v=683a1dcc8001" width="100%" alt="3D contributions, last 30 days">
 
 <p align="center"><a href="https://github.com/nullphantom26?tab=repositories"><img src="assets/phantom/footer/explore.svg" alt="Explore all repositories" width="245"></a></p>
 
